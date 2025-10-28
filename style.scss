@@ -1,0 +1,22 @@
+/* ARCHIVO PRINCIPAL - Importa todos los módulos SCSS */
+
+/* BASE - Fundamentos del proyecto */
+@import 'scss/base/variables';
+@import 'scss/base/reset';
+@import 'scss/base/typography';
+
+/* LAYOUT - Estructura de la página */
+@import 'scss/layout/header';
+@import 'scss/layout/footer';
+@import 'scss/layout/hero';
+@import 'scss/layout/sales-points';
+
+/* COMPONENTS - Componentes reutilizables */
+@import 'scss/components/button';
+@import 'scss/components/cta';
+@import 'scss/components/numbered-items';
+@import 'scss/components/slider';
+@import 'scss/components/social-list';
+
+/* UTILITIES - Clases de utilidad */
+@import 'scss/utilities/utilities';

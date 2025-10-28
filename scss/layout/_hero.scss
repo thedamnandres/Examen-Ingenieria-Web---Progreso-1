@@ -1,0 +1,24 @@
+/* HERO SECTION */
+.hero__image {
+  @media (max-width: 50em) {
+    order: -1;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    top: 0;
+    width: 87%;
+    max-height: 70vh;
+    aspect-ratio: 1 / 1.2;
+    background-image: url("images/bg-tablet-pattern.svg");
+    background-repeat: no-repeat;
+    background-position: bottom left;
+
+    @media (min-width: 47em) {
+      width: 45%;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+/* SALES POINTS SECTION */
+.sales-points__blog {
+  position: relative;
+
+  &::before {
+    content: url("images/bg-tablet-pattern.svg");
+    zoom: 40%;
+    position: absolute;
+    z-index: -1;
+    left: 70%;
+    bottom: 120%;
+    width: 100px;
+
+    @media (min-width: 47em) {
+      zoom: 70%;
+      z-index: -1;
+      left: -500px;
+      top: 42%;
+      width: 100px;
+    }
+  }
+}

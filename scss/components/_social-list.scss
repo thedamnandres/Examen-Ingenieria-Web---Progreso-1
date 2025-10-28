@@ -1,0 +1,24 @@
+/* LISTA DE REDES SOCIALES */
+.social-list {
+  display: flex;
+  gap: var(--size-600);
+
+  @media (min-width: 47em) {
+    gap: var(--size-300);
+  }
+
+  a:is(:hover, :focus) .social-icon {
+    fill: var(--clr-accent-400);
+  }
+}
+
+.social-icon {
+  width: var(--size-600);
+  aspect-ratio: 1;
+  fill: var(--clr-neutral-100);
+
+  @media (min-width: 47em) {
+    width: var(--size-500);
+    max-width: revert;
+  }
+}
